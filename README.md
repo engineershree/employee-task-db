@@ -1,9 +1,17 @@
 # Employee Task Management System
 
-A production-ready Spring Boot backend system for managing employee tasks with role-based access control, PostgreSQL database, and comprehensive REST APIs.
+A premium, full-stack task management system with role-based dashboards, featuring a modern React frontend and Spring Boot backend with JWT authentication.
 
-## 🚀 Tech Stack
+## 🌟 **Live Demo & Features**
 
+- **🎨 Premium UI/UX**: Modern, responsive design with animations
+- **🔐 Role-Based Access**: Admin and Employee dashboards
+- **📱 Mobile Responsive**: Works perfectly on all devices
+- **🚀 Production Ready**: Complete authentication, security, and deployment setup
+
+## �️ **Tech Stack**
+
+### **Backend**
 - **Spring Boot 3.2.5** - Main framework
 - **PostgreSQL** - Database
 - **Spring Data JPA/Hibernate** - ORM
@@ -12,43 +20,64 @@ A production-ready Spring Boot backend system for managing employee tasks with r
 - **Maven** - Build tool
 - **Java 17** - Programming language
 
-## 📋 Features
+### **Frontend**
+- **React 18** - Frontend framework
+- **Styled-Components** - CSS-in-JS styling
+- **React Router** - Navigation
+- **Axios** - HTTP client
+- **Inter Font** - Typography
+- **Vite** - Build tool
 
-### 🔐 Authentication & Authorization
-- JWT-based authentication
+## 📋 **Features**
+
+### 🎨 **Premium Frontend Features**
+- **Split-Screen Login/Registration**: Modern, gradient-based design
+- **Role-Based Dashboards**: Separate interfaces for Admin and Employee
+- **Responsive Design**: Mobile-first approach with perfect scaling
+- **Smooth Animations**: Fade-in, slide-in, and hover effects
+- **Glassmorphism Effects**: Modern UI with backdrop blur
+- **Floating Labels**: Premium input field interactions
+- **Micro-Interactions**: Button hover states, loading spinners
+
+### 🔐 **Authentication & Authorization**
+- JWT-based authentication with role validation
+- Secure login/registration with premium UI
 - Role-based access control (ADMIN/EMPLOYEE)
-- Secure password hashing with BCrypt
+- Automatic routing based on user role
+- Session management with localStorage
 
-### 👥 User Management
-- Employee registration and management
-- Role assignment (Admin/Employee)
-- Soft delete functionality
+### 👥 **Admin Dashboard Features**
+- **Employee Management**: View and manage team members
+- **Task Statistics**: Real-time overview of all tasks
+- **Recent Activity**: Track system events and updates
+- **Quick Actions**: Create tasks, manage employees, view reports
+- **Premium UI**: Gradient cards, smooth animations
 
-### 📝 Task Management
+### 📊 **Employee Dashboard Features**
+- **Personal Task Overview**: View assigned tasks
+- **Task Management**: Update status, track progress
+- **Priority System**: Color-coded task priorities
+- **Performance Metrics**: Personal statistics
+- **Quick Actions**: Create tasks, view all tasks, time tracking
+
+### 📝 **Backend Task Management**
 - Complete CRUD operations for tasks
 - Task assignment to employees
 - Priority and status management
 - Due date tracking with delay detection
 - Activity logging for all task operations
+- Role-based API access control
 
-### 📊 Dashboard & Analytics
-- Task statistics (total, completed, pending, delayed)
-- Per-employee task metrics
-- Real-time dashboard data
+## 🛠️ **Setup Instructions**
 
-### 🔄 Activity Logging
-- Automatic logging of all task operations
-- Track task creation, updates, status changes, and deletions
-- Employee activity tracking
+### **Prerequisites**
+- **Java 17** or higher
+- **Maven 3.6** or higher  
+- **PostgreSQL 12** or higher
+- **Node.js 16** or higher
+- **npm** or **yarn**
 
-## 🛠️ Setup Instructions
-
-### Prerequisites
-- Java 17 or higher
-- Maven 3.6 or higher
-- PostgreSQL 12 or higher
-
-### Database Setup
+### **Database Setup**
 
 1. **Create Database:**
    ```sql
@@ -63,21 +92,61 @@ A production-ready Spring Boot backend system for managing employee tasks with r
    spring.datasource.password=your_password
    ```
 
-### Running the Application
+### **Backend Setup**
 
-1. **Clone and Build:**
+1. **Navigate to Backend:**
    ```bash
-   git clone <repository-url>
    cd Employee_task_db
-   mvn clean install
    ```
 
-2. **Run the Application:**
+2. **Build and Run:**
    ```bash
+   mvn clean install
    mvn spring-boot:run
    ```
 
-The application will start on `http://localhost:8080`
+The backend will start on `http://localhost:8080`
+
+### **Frontend Setup**
+
+1. **Navigate to Frontend:**
+   ```bash
+   cd frontend
+   ```
+
+2. **Install Dependencies:**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Start Development Server:**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+The frontend will start on `http://localhost:5173`
+
+### **Quick Start**
+
+1. **Start Backend** (Terminal 1):
+   ```bash
+   cd Employee_task_db
+   mvn spring-boot:run
+   ```
+
+2. **Start Frontend** (Terminal 2):
+   ```bash
+   cd Employee_task_db/frontend
+   npm run dev
+   ```
+
+3. **Access Application:**
+   - **Frontend**: `http://localhost:5173`
+   - **Backend API**: `http://localhost:8080`
 
 ### Default Data
 
